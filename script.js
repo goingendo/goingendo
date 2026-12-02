@@ -24,8 +24,8 @@ if (year) year.textContent = new Date().getFullYear();
 // Waitlist modal. Buttons with data-open-waitlist open it; data-tier and data-role pre-tag it.
 const FORM_ENDPOINT = 'https://formspree.io/f/xjyykvle';
 const dialog = document.getElementById('waitlist-dialog');
-const defaultTier = 'Founding 75 waitlist';
-const defaultNote = 'Free community access. Founding batch capped at 75 builders.';
+const defaultTier = 'Open community';
+const defaultNote = 'Free community access. One email, no card.';
 
 function resetModal() {
   const f = dialog.querySelector('form');
@@ -36,10 +36,10 @@ function resetModal() {
 
 document.querySelectorAll('[data-open-waitlist]').forEach((btn) =>
   btn.addEventListener('click', () => {
-    const tier = btn.dataset.tier || defaultTier;
+    const tier = btn.dataset.interest || defaultTier;
     document.getElementById('wl-tier').value = tier;
     document.getElementById('wl-tier-label').textContent =
-      btn.dataset.tier ? 'Interested in: ' + tier : defaultNote;
+      btn.dataset.interest ? 'Joining for: ' + tier : defaultNote;
     if (btn.dataset.role) document.getElementById('wl-role').value = btn.dataset.role;
     resetModal();
     if (typeof dialog.showModal === 'function') dialog.showModal();
