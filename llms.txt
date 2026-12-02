@@ -1,34 +1,34 @@
 # Going Endo
 
-> Going Endo is a free online community where people learn AI and emerging technology by doing. Members pick a real problem, team up with people who have different skills, and work together for 30 days to finish a working project.
+> A free community to learn AI by making something real with other people. Join free, team up on a real problem, and finish a project you can show in 30 days.
 
-Going Endo LLC is based in Salt Lake City, Utah. The community is online and open to people anywhere.
+Going Endo LLC is in Salt Lake City, Utah. The community is online.
 
 ## How it works
 
-1. Join free with one email.
-2. Learn what AI can do today in free live sessions.
-3. Team up. Pick a real problem and get matched with people who have the skills you need.
-4. Make it real. Work together for 30 days and finish with a working project you can show.
+1. Join. One email. It is free.
+2. Learn. See what AI can do today.
+3. Team up. Pick a real problem and find your people.
+4. Make it. 30 days. One project you can show.
 
 ## Pages
 
-- [Home](https://goingendo.com/): what Going Endo is, how it works, Challenge #1, and common questions
+- [Home](https://goingendo.com/)
 - [Privacy Policy](https://goingendo.com/privacy.html)
 
-## Frequently asked questions
+## Questions
 
 **What is Going Endo?**
-Going Endo is a free online community where people learn AI and emerging technology by doing. Members pick a real problem, team up with people who have different skills, and work together for 30 days to finish a working project.
+A free community to learn AI by making something real with other people.
 
-**Is Going Endo free to join?**
-Yes. Joining takes one email and costs nothing. You can look at public challenges and community discussions before you decide to take part.
+**Is it free to join?**
+Yes. Joining takes one email.
 
 **Do I need to know how to code?**
-No. Teams mix people with different skills, including coders, designers, researchers and experts in a field. People with real problems and deep know-how are as welcome as people who build.
+No. Teams mix coders, designers, researchers and experts in a field.
 
-**How does Going Endo work?**
-You join free, learn what AI can do today in live sessions, pick a real problem and team up, then work together for 30 days to finish a working project you can show.
+**How does it work?**
+Join, learn, team up, then make a project in 30 days.
 
 **Where is Going Endo?**
-Going Endo is online, so you can take part from anywhere. Going Endo LLC is based in Salt Lake City, Utah.
+Online, so you can join from anywhere. Going Endo LLC is in Salt Lake City, Utah.
