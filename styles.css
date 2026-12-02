@@ -105,19 +105,20 @@ p { margin: 0; }
 .badge-dark { background: var(--teal); color: var(--lime); }
 
 /* Journey map */
-.journey-intro { font-size: 1.25rem; color: var(--muted); margin: -36px 0 48px; }
-.journey { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; position: relative; counter-reset: s; }
-.journey::before { content: ""; position: absolute; top: 46px; left: 8%; right: 8%; height: 3px; background: linear-gradient(90deg, var(--lime), var(--teal)); border-radius: 3px; }
+.journey { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; position: relative; }
+.journey::before { content: ""; position: absolute; top: 46px; left: 12%; right: 12%; height: 3px; background: linear-gradient(90deg, var(--lime), var(--teal)); border-radius: 3px; }
 .stage { position: relative; background: var(--ivory); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 18px 22px; display: flex; flex-direction: column; gap: 8px; }
 .stage .num { width: 44px; height: 44px; font-size: 1.125rem; border: 3px solid var(--white); }
 .stage h3 { color: var(--teal); margin-top: 6px; }
-.stage p { font-size: .9375rem; color: var(--muted); }
+.stage p { font-size: 1.0625rem; color: var(--muted); }
 .stage .leave { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); color: var(--graphite); }
 .stage-start { background: var(--teal); border-color: var(--teal); }
 .stage-start h3 { color: var(--ivory); }
 .stage-start p { color: var(--on-dark); }
 .stage-start .leave { border-top-color: rgba(255,255,255,.2); color: var(--ivory); }
-.journey-cta { margin-top: 48px; }
+.journey-cta { margin-top: 32px; }
+.outcome { margin-top: 40px; font-size: clamp(1.25rem, 2.2vw, 1.6rem); color: var(--graphite); max-width: 40rem; }
+.outcome strong { color: var(--teal); }
 @media (max-width: 1040px) {
   .journey { grid-template-columns: 1fr; }
   .journey::before { top: 24px; bottom: 24px; left: 41px; right: auto; width: 3px; height: auto; background: linear-gradient(180deg, var(--lime), var(--teal)); }

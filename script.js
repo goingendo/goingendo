@@ -25,7 +25,6 @@ if (year) year.textContent = new Date().getFullYear();
 const FORM_ENDPOINT = 'https://formspree.io/f/xjyykvle';
 const dialog = document.getElementById('waitlist-dialog');
 const defaultTier = 'Open community';
-const defaultNote = 'Free community access. One email, no card.';
 
 function resetModal() {
   const f = dialog.querySelector('form');
@@ -38,8 +37,6 @@ document.querySelectorAll('[data-open-waitlist]').forEach((btn) =>
   btn.addEventListener('click', () => {
     const tier = btn.dataset.interest || defaultTier;
     document.getElementById('wl-tier').value = tier;
-    document.getElementById('wl-tier-label').textContent =
-      btn.dataset.interest ? 'Joining for: ' + tier : defaultNote;
     if (btn.dataset.role) document.getElementById('wl-role').value = btn.dataset.role;
     resetModal();
     if (typeof dialog.showModal === 'function') dialog.showModal();
