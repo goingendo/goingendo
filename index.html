@@ -144,7 +144,7 @@
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
       <a href="#top" class="brand">
-        <img src="assets/logo.jpg" alt="Going Endo logo" width="44" height="44">
+        <img src="assets/mark-sm.png" alt="Going Endo logo" width="26" height="44">
         <span>GOING ENDO</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
@@ -161,8 +161,9 @@
   <main id="main">
     <!-- HERO -->
     <section id="top" class="wrap hero">
+      <div class="hero-copy">
       <h1>Learn AI by making something real.</h1>
-      <p class="lede">Free to join. Team up on real problems. Finish a project in 30 days.</p>
+      <p class="lede">Going Endo is a free community where you learn AI by making something real. Pick a real problem, team up with people who have the skills you need, and finish a working project in 30 days.</p>
       <form class="hero-form" data-waitlist novalidate>
         <p class="hidden"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
         <input type="hidden" name="source" value="hero">
@@ -171,22 +172,20 @@
         <label class="sr" for="hero-role">I want to</label>
         <select id="hero-role" name="role" aria-label="I want to">
           <option>Learn</option>
+          <option>Code or design</option>
           <option>Share expertise</option>
           <option>Sponsor a problem</option>
         </select>
         <button type="submit" class="btn btn-lime btn-lg">Start free</button>
         <p class="form-error" role="alert" hidden>Something went wrong. Please try again.</p>
       </form>
-      <ul class="gets" aria-label="What you get when you join">
-        <li>Free live kickoff session</li>
-        <li>Real problems to work on</li>
-        <li>A team and a finished project</li>
-      </ul>
       <div class="thanks hero-thanks" role="status" hidden>
         <p class="thanks-title">You're in.</p>
         <p>We'll be in touch soon. Meanwhile, see Challenge #1.</p>
         <a href="#challenge" class="btn btn-dark">See Challenge #1</a>
       </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><img src="assets/mark.png" alt="" width="300" height="557"></div>
     </section>
 
     <!-- HOW IT WORKS -->
@@ -218,25 +217,47 @@
       </div>
     </section>
 
-    <!-- CHALLENGES -->
-    <section id="challenge" class="wrap section">
-      <h2 class="display teal">Start with a real problem.</h2>
-      <div class="challenges">
-        <article class="challenge">
-          <h3>Challenge #1</h3>
-          <p>Make a practical AI tool for a real problem.</p>
-          <button type="button" class="btn btn-lime" data-open-waitlist data-interest="Challenge #1">Join free</button>
+    <!-- SEATS -->
+    <section id="seats" class="wrap section">
+      <h2 class="display teal">There's a seat for you.</h2>
+      <div class="seats">
+        <article class="seat">
+          <h3>I'm curious.</h3>
+          <p>Learn AI by doing it with others.</p>
+          <button type="button" class="btn btn-outline" data-open-waitlist data-role="Learn" data-interest="Learner">Join</button>
         </article>
-        <article class="challenge challenge-light">
-          <h3>Got a problem?</h3>
-          <p>Tell us. We'll turn it into a challenge.</p>
-          <button type="button" class="btn btn-dark" data-open-waitlist data-role="Share expertise" data-interest="Bring a challenge">Share it</button>
+        <article class="seat">
+          <h3>I code or design.</h3>
+          <p>Make real things with a team.</p>
+          <button type="button" class="btn btn-outline" data-open-waitlist data-role="Code or design" data-interest="Code or design">Join</button>
+        </article>
+        <article class="seat">
+          <h3>I know a field.</h3>
+          <p>Point the team at the right problem.</p>
+          <button type="button" class="btn btn-outline" data-open-waitlist data-role="Share expertise" data-interest="Expertise">Join</button>
+        </article>
+        <article class="seat">
+          <h3>I have a problem.</h3>
+          <p>Bring it. We'll make it a challenge.</p>
+          <button type="button" class="btn btn-outline" data-open-waitlist data-role="Sponsor a problem" data-interest="Bring a challenge">Share it</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- CHALLENGE #1 -->
+    <section id="challenge" class="band-white">
+      <div class="wrap section">
+        <article class="challenge challenge-wide">
+          <p class="live"><span class="dot" aria-hidden="true"></span>First group forming</p>
+          <h2>Challenge #1</h2>
+          <p class="challenge-text">Make a practical AI tool for a real problem.</p>
+          <button type="button" class="btn btn-lime btn-lg" data-open-waitlist data-interest="Challenge #1">Join the first group</button>
         </article>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="band-white">
+    <section id="faq">
       <div class="wrap section">
         <h2 class="display teal">Questions.</h2>
         <div class="faq">
@@ -252,7 +273,7 @@
     <!-- FINAL CTA -->
     <section class="band-teal">
       <div class="wrap section final">
-        <h2 class="display">Start today.</h2>
+        <h2 class="display">Come build with us.</h2>
         <button type="button" class="btn btn-lime btn-lg" data-open-waitlist>Join free</button>
       </div>
     </section>
@@ -280,6 +301,7 @@
         <label for="wl-role">I want to</label>
         <select id="wl-role" name="role">
           <option>Learn</option>
+          <option>Code or design</option>
           <option>Share expertise</option>
           <option>Sponsor a problem</option>
         </select>
