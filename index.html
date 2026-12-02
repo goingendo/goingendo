@@ -7,21 +7,19 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-PE0M7C7KN4');
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Going Endo | Find the AI worth doing.</title>
-  <meta name="description" content="Going Endo helps leadership teams choose the AI use case that pays off for the business and the people it depends on.">
+  <title>Going Endo | Emerging tech, built together.</title>
+  <meta name="description" content="Going Endo is an open community where builders turn AI and emerging tech into working prototypes in 30 day sprints. Join the Founding 75 waitlist.">
   <link rel="canonical" href="https://goingendo.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Going Endo">
   <meta property="og:url" content="https://goingendo.com/">
-  <meta property="og:title" content="Going Endo | Find the AI worth doing.">
-  <meta property="og:description" content="Going Endo helps leadership teams choose the AI use case that pays off for the business and the people it depends on.">
+  <meta property="og:title" content="Going Endo | Emerging tech, built together.">
+  <meta property="og:description" content="Move beyond passive AI tutorials. Build real prototypes with a global crowd of builders.">
   <meta property="og:image" content="https://goingendo.com/assets/logo.jpg">
-  <meta property="og:image:alt" content="Going Endo logo">
   <meta name="twitter:card" content="summary">
   <meta name="theme-color" content="#123C3A">
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -33,56 +31,13 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://goingendo.com/#organization",
-        "name": "Going Endo",
-        "legalName": "Going Endo LLC",
-        "url": "https://goingendo.com",
-        "logo": "https://goingendo.com/assets/logo.jpg",
-        "description": "Going Endo helps leadership teams choose the AI use case that pays off for the business and the people it depends on.",
-        "founder": {
-          "@type": "Person",
-          "name": "Matthew Hill",
-          "jobTitle": "Founder",
-          "image": "https://goingendo.com/assets/founder.jpg"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Salt Lake City",
-          "addressRegion": "Utah",
-          "addressCountry": "US"
-        },
-        "areaServed": [
-          {
-            "@type": "Country",
-            "name": "United States",
-            "identifier": "US"
-          },
-          {
-            "@type": "Country",
-            "name": "United Arab Emirates",
-            "identifier": "AE"
-          },
-          {
-            "@type": "Country",
-            "name": "Singapore",
-            "identifier": "SG"
-          },
-          {
-            "@type": "Country",
-            "name": "United Kingdom",
-            "identifier": "GB"
-          },
-          {
-            "@type": "Country",
-            "name": "Switzerland",
-            "identifier": "CH"
-          }
-        ]
-      }
-    ]
+    "@type": "Organization",
+    "name": "Going Endo",
+    "legalName": "Going Endo LLC",
+    "url": "https://goingendo.com",
+    "logo": "https://goingendo.com/assets/logo.jpg",
+    "description": "An open innovation and emerging technology builder community.",
+    "address": { "@type": "PostalAddress", "addressLocality": "Salt Lake City", "addressRegion": "UT", "addressCountry": "US" }
   }
   </script>
 </head>
@@ -99,10 +54,11 @@
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
       </button>
       <div class="nav-links" id="nav-links">
-        <a href="#how-it-works">How it works</a>
-        <a href="partners.html">For partners</a>
-        <a href="faq.html">FAQ</a>
-        <a href="#book" class="btn btn-dark btn-sm" data-interest="workshop">Book a workshop</a>
+        <a href="#pipeline">Pipeline</a>
+        <a href="#challenge">Challenge #1</a>
+        <a href="#passes">Passes</a>
+        <a href="#sponsors">Sponsors</a>
+        <button type="button" class="btn btn-lime btn-sm" data-open-waitlist>Join waitlist</button>
       </div>
     </nav>
   </header>
@@ -110,179 +66,177 @@
   <main id="main">
     <!-- HERO -->
     <section id="top" class="wrap hero">
-      <h1>Find the AI worth doing.</h1>
-      <p class="industry-line">
-        <label for="industry">I run a</label>
-        <select id="industry" class="industry-select">
-          <option selected>Manufacturing</option>
-          <option>Logistics</option>
-          <option>Healthcare</option>
-          <option>Professional services</option>
-          <option>Financial services</option>
-          <option>Construction</option>
+      <h1>Emerging tech,<br>built together.</h1>
+      <p class="lede">Move beyond passive AI tutorials. Join a global crowd of builders turning real problems into working prototypes in 30 day sprints.</p>
+      <form class="hero-form" data-waitlist novalidate>
+        <p class="hidden"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+        <input type="hidden" name="interested_tier" value="Founding 75 waitlist">
+        <label class="sr" for="hero-email">Email</label>
+        <input id="hero-email" name="email" type="email" placeholder="you@email.com" autocomplete="email" required>
+        <label class="sr" for="hero-role">I am a</label>
+        <select id="hero-role" name="role" aria-label="I am a">
+          <option>Builder</option>
+          <option>Domain expert</option>
+          <option>Sponsor</option>
         </select>
-        <span>business.</span>
-      </p>
-      <ul class="ideas" id="ideas" aria-live="polite">
-          <li><strong>Predict breakdowns before they happen.</strong> Less downtime. Safer shifts.</li>
-          <li><strong>Cut energy use on the line.</strong> Lower bills. Lower emissions.</li>
-          <li><strong>Spot defects with cameras.</strong> Less scrap. Less waste.</li>
-      </ul>
-      <p class="hero-note">Examples of common AI uses. Your workshop finds yours.</p>
-      <a href="#book" class="btn btn-dark btn-lg hero-cta" data-interest="workshop">Find yours in an online workshop</a>
+        <button type="submit" class="btn btn-lime btn-lg">Join the Founding 75 Waitlist</button>
+        <p class="form-error" role="alert" hidden>Something went wrong. Please try again.</p>
+      </form>
+      <p class="hero-note">Free community access. Founding batch capped at 75 builders.</p>
+      <div class="thanks hero-thanks" role="status" hidden>
+        <p class="thanks-title">You're on the list.</p>
+        <p>We'll email you next steps for the free live AI Challenge Kickoff Workshop.</p>
+      </div>
     </section>
 
-    <!-- HOW IT WORKS -->
-    <section id="how-it-works" class="band-white">
+    <!-- PIPELINE -->
+    <section id="pipeline" class="band-white">
       <div class="wrap section">
-        <h2 class="display teal">Here's how it works.</h2>
-        <ol class="tiles">
-          <li class="tile">
-            <h3>AI Workshop.</h3>
-            <p>An online session with your leadership team.</p>
-          </li>
-          <li class="tile">
-            <h3>AI Plan.</h3>
-            <p>One page: the problem, the payoff, the smallest test.</p>
-          </li>
-          <li class="tile">
-            <h3>AI Sprint.</h3>
-            <p>We build it and test it with our specialists.</p>
-          </li>
+        <h2 class="display teal">Five steps. One cycle.</h2>
+        <ol class="steps">
+          <li><span class="num">1</span><h3>Learn.</h3><p>Live practitioner briefings on what AI can actually do today.</p></li>
+          <li><span class="num">2</span><h3>Discover.</h3><p>Concrete problem briefs worth solving. Open to everyone at $0.</p></li>
+          <li><span class="num">3</span><h3>Connect.</h3><p>Match with coders, designers, and domain experts.</p></li>
+          <li><span class="num">4</span><h3>Create.</h3><p>Ship a tested prototype in a 30 day sprint.</p></li>
+          <li><span class="num">5</span><h3>Launch.</h3><p>Present at a Demo Showcase and turn proof of work into ventures.</p></li>
         </ol>
       </div>
     </section>
 
-    <!-- SAMPLE BRIEF -->
-    <section id="sample-plan" class="wrap section">
-      <h2 class="display teal">What you walk away with.</h2>
-      <article class="plan" aria-label="Sample AI Plan">
-        <span class="plan-tag">Sample</span>
-        <header class="plan-head">
-          <p class="plan-title">AI Plan</p>
-          <p class="plan-for">For a fictional manufacturer</p>
-        </header>
-        <div class="plan-body">
-            <div class="plan-row">
-              <h3>The problem.</h3>
-              <p>Unplanned machine stops on the main production line.</p>
-            </div>
-            <div class="plan-row">
-              <h3>What it costs today.</h3>
-              <p>Lost output, overtime to catch up, and rush orders for spare parts.</p>
-            </div>
-            <div class="plan-row">
-              <h3>The AI use case.</h3>
-              <p>Use the sensor data the machines already collect to predict breakdowns before they happen.</p>
-            </div>
-            <div class="plan-row">
-              <h3>Payoff for the business.</h3>
-              <p>Less downtime, fewer emergency repairs, and steadier output.</p>
-            </div>
-            <div class="plan-row">
-              <h3>Payoff for your people and partners.</h3>
-              <p>Safer, calmer shifts for operators. More reliable deliveries for customers and suppliers.</p>
-            </div>
-            <div class="plan-row">
-              <h3>Risks.</h3>
-              <p>Sensor data may be patchy. Operators need to trust the alerts before they act on them.</p>
-            </div>
-            <div class="plan-row">
-              <h3>The smallest test.</h3>
-              <p>Run predictions on one line and compare its stops with a similar line that runs as usual.</p>
-            </div>
-        </div>
+    <!-- CHALLENGE #1 -->
+    <section id="challenge" class="wrap section">
+      <h2 class="display teal">Start with a real problem.</h2>
+      <article class="challenge">
+        <span class="badge">Free to browse &bull; Cohort 1 starts soon</span>
+        <h3>Challenge #1: Practical AI Workflow Build</h3>
+        <p>Our first public challenge. Build a practical AI workflow or tool that solves a real problem for real people. Browse the brief for free. Join a sprint when you are ready to ship.</p>
+        <button type="button" class="btn btn-dark" data-open-waitlist data-tier="Open Community">Get the brief</button>
       </article>
     </section>
 
-    <!-- BOOK -->
-    <section id="book" class="band-white">
-      <div class="wrap section contact">
-        <div class="contact-intro">
-          <h2 class="display teal">Book a workshop.</h2>
-          <p class="statement">Tell us about your business. We'll reply with dates and next steps.</p>
+    <!-- PASSES -->
+    <section id="passes" class="band-white">
+      <div class="wrap section">
+        <h2 class="display teal">Start free. Unlock speed when you're ready to ship.</h2>
+        <div class="passes">
+          <article class="pass">
+            <h3>Open Community</h3>
+            <p class="price">$0</p>
+            <p class="cadence">Free forever</p>
+            <ul>
+              <li>Browse public challenges</li>
+              <li>Submit ideas</li>
+              <li>Join open discussions</li>
+              <li>Watch public demo showcases</li>
+            </ul>
+            <button type="button" class="btn btn-outline" data-open-waitlist data-tier="Open Community">Join free</button>
+          </article>
+          <article class="pass">
+            <h3>Builder Session Pass</h3>
+            <p class="price">$39</p>
+            <p class="cadence">One time &bull; 1 sprint</p>
+            <ul>
+              <li>Entry to a live 30 day build sprint</li>
+              <li>Kickoff and check-in sessions</li>
+              <li>Starter AI and workflow templates</li>
+              <li>Peer feedback</li>
+            </ul>
+            <button type="button" class="btn btn-outline" data-open-waitlist data-tier="Builder Session Pass ($39)">Get on the list</button>
+          </article>
+          <article class="pass">
+            <h3>Core Builder Pass</h3>
+            <p class="price">$199<span>/year</span></p>
+            <p class="cadence">12 months of challenges</p>
+            <ul>
+              <li>Everything in Session Pass</li>
+              <li>Guided build workshops</li>
+              <li>Recorded playbooks</li>
+              <li>Partner tool and API perks</li>
+              <li>Priority team matching</li>
+            </ul>
+            <button type="button" class="btn btn-outline" data-open-waitlist data-tier="Core Builder Pass ($199/yr)">Get on the list</button>
+          </article>
+          <article class="pass pass-featured">
+            <span class="badge badge-dark">Founding 75</span>
+            <h3>Founding All-Access Pass</h3>
+            <p class="price">$399</p>
+            <p class="cadence">12 months &bull; capped at 75</p>
+            <ul>
+              <li>All cohorts, challenges, and live build rooms</li>
+              <li>Founding Member badge</li>
+              <li>1:1 office hours and demo reviews</li>
+              <li>Priority access to sponsor briefs</li>
+            </ul>
+            <button type="button" class="btn btn-lime" data-open-waitlist data-tier="Founding All-Access Pass ($399)">Claim a founding spot</button>
+          </article>
         </div>
-        <div class="signup-form-wrap">
-          <!-- Messages go to Formspree (see README). -->
-          <form name="book-workshop" method="POST" action="https://formspree.io/f/xjyykvle" id="signup-form">
-            <p class="hidden"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
-            <div class="row">
-              <div class="field">
-                <label for="name">Name</label>
-                <input id="name" name="name" type="text" autocomplete="name" required>
-              </div>
-              <div class="field">
-                <label for="email">Work email</label>
-                <input id="email" name="email" type="email" autocomplete="email" required>
-              </div>
-            </div>
-            <div class="row">
-              <div class="field">
-                <label for="organization">Organization</label>
-                <input id="organization" name="organization" type="text" autocomplete="organization" required>
-              </div>
-              <div class="field">
-                <label for="organization-type">I am</label>
-                <select id="organization-type" name="organization_type" required>
-                  <option value="" disabled selected>Choose one</option>
-                  <option>A company</option>
-                  <option>An association or chamber</option>
-                  <option>An innovation or economic development agency</option>
-                  <option>A university or research institution</option>
-                  <option>Other</option>
-                </select>
-              </div>
-            </div>
-            <div class="row">
-              <div class="field">
-                <label for="country">Country</label>
-                <select id="country" name="country" required>
-                  <option value="" disabled selected>Choose one</option>
-                  <option>United States</option>
-                  <option>United Arab Emirates</option>
-                  <option>Singapore</option>
-                  <option>United Kingdom</option>
-                  <option>Switzerland</option>
-                  <option>Other</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="interest">I'm interested in</label>
-                <select id="interest" name="interest" required>
-                  <option value="" disabled>Choose one</option>
-                  <option>A briefing for our members</option>
-                  <option selected>A workshop for our leadership team</option>
-                  <option>Something else</option>
-                </select>
-              </div>
-            </div>
-            <div class="field" id="members-field" hidden>
-              <label for="members">Approximate number of members <span class="muted">(optional)</span></label>
-              <input id="members" name="members" type="number" min="1" step="1" inputmode="numeric" disabled>
-            </div>
-            <div class="field">
-              <label for="message">Your challenge <span class="muted">(optional)</span></label>
-              <textarea id="message" name="message" rows="4"></textarea>
-            </div>
-            <button type="submit" class="btn btn-dark btn-lg">Send request</button>
-            <p class="small"><a href="privacy.html">See our Privacy Policy</a></p>
-            <p class="form-error" role="alert" hidden>Something went wrong. Please try again.</p>
-          </form>
-          <div class="thanks" role="status" hidden>
-            <p class="thanks-title">Thank you.</p>
-            <p>We'll be in touch.</p>
-          </div>
+      </div>
+    </section>
+
+    <!-- SPONSORS -->
+    <section id="sponsors" class="wrap section">
+      <div class="teams">
+        <div class="team">
+          <h3>Team Packs</h3>
+          <p class="price-sm">$1,500</p>
+          <p>Sprint seats for 5 to 10 builders, with team onboarding and demo review. Built for startups, agencies, and university innovation groups.</p>
+          <button type="button" class="btn btn-dark btn-sm" data-open-waitlist data-role="Sponsor" data-tier="Team Pack ($1,500)">Talk to us</button>
         </div>
+        <div class="team">
+          <h3>Sponsored Challenges</h3>
+          <p class="price-sm">$10,000 to $15,000</p>
+          <p>Bring us a real problem. We recruit the builders, run the sprint, and show the prototype, with a clear path to follow-on work under written terms.</p>
+          <button type="button" class="btn btn-dark btn-sm" data-open-waitlist data-role="Sponsor" data-tier="Sponsored Challenge ($10k-$15k)">Sponsor a challenge</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="band-teal">
+      <div class="wrap section final">
+        <h2 class="display">Build what comes next.</h2>
+        <button type="button" class="btn btn-lime btn-lg" data-open-waitlist>Join the Founding 75 Waitlist</button>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer">
-      <p><a href="partners.html">For partners</a> · <a href="faq.html">FAQ</a> · <a href="privacy.html">Privacy Policy</a></p>
-      <p>© <span id="year">2026</span> Going Endo LLC</p>
+      <p><a href="#pipeline">Pipeline</a> &middot; <a href="#passes">Passes</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+      <p>&copy; <span id="year">2026</span> Going Endo LLC</p>
     </div>
   </footer>
+
+  <!-- WAITLIST MODAL -->
+  <dialog id="waitlist-dialog" aria-labelledby="wl-title">
+    <form data-waitlist novalidate>
+      <button type="button" class="close" aria-label="Close" data-close>&times;</button>
+      <h2 id="wl-title">Join the waitlist</h2>
+      <p class="small muted" id="wl-tier-label">Free community access. Founding batch capped at 75 builders.</p>
+      <p class="hidden"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="interested_tier" id="wl-tier" value="Founding 75 waitlist">
+      <div class="field">
+        <label for="wl-email">Email</label>
+        <input id="wl-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="field">
+        <label for="wl-role">I am a</label>
+        <select id="wl-role" name="role">
+          <option>Builder</option>
+          <option>Domain expert</option>
+          <option>Sponsor</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-lime btn-lg">Join the waitlist</button>
+      <p class="small"><a href="privacy.html">Privacy Policy</a></p>
+      <p class="form-error" role="alert" hidden>Something went wrong. Please try again.</p>
+    </form>
+    <div class="thanks modal-thanks" role="status" hidden>
+      <p class="thanks-title">You're on the list.</p>
+      <p>We'll email you next steps for the free live AI Challenge Kickoff Workshop.</p>
+      <button type="button" class="btn btn-dark" data-close>Done</button>
+    </div>
+  </dialog>
 
   <script src="script.js"></script>
 </body>
