@@ -11,16 +11,24 @@
   </script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Going Endo | Emerging tech, built together.</title>
-  <meta name="description" content="Going Endo is a free community where people learn AI by doing and team up to make real projects in 30 days. Join free.">
+  <title>Going Endo: Learn AI by Doing, Together</title>
+  <meta name="description" content="Going Endo is a free community to learn AI and emerging tech by doing. Team up on real problems and finish a working project in 30 days. Join free.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://goingendo.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Going Endo">
+  <meta property="og:locale" content="en_US">
   <meta property="og:url" content="https://goingendo.com/">
-  <meta property="og:title" content="Going Endo | Emerging tech, built together.">
-  <meta property="og:description" content="Learn AI by doing. Team up to solve real problems and make real projects.">
-  <meta property="og:image" content="https://goingendo.com/assets/logo.jpg">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:title" content="Going Endo: Learn AI by Doing, Together">
+  <meta property="og:description" content="Going Endo is a free community to learn AI and emerging tech by doing. Team up on real problems and finish a working project in 30 days. Join free.">
+  <meta property="og:image" content="https://goingendo.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Going Endo. Emerging tech, built together.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Going Endo: Learn AI by Doing, Together">
+  <meta name="twitter:description" content="Going Endo is a free community to learn AI and emerging tech by doing. Team up on real problems and finish a working project in 30 days. Join free.">
+  <meta name="twitter:image" content="https://goingendo.com/assets/og.png">
   <meta name="theme-color" content="#123C3A">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -31,13 +39,102 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Going Endo",
-    "legalName": "Going Endo LLC",
-    "url": "https://goingendo.com",
-    "logo": "https://goingendo.com/assets/logo.jpg",
-    "description": "A free community for learning AI and emerging technology by doing.",
-    "address": { "@type": "PostalAddress", "addressLocality": "Salt Lake City", "addressRegion": "UT", "addressCountry": "US" }
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://goingendo.com/#organization",
+        "name": "Going Endo",
+        "legalName": "Going Endo LLC",
+        "url": "https://goingendo.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://goingendo.com/assets/logo.jpg",
+          "width": 512,
+          "height": 512
+        },
+        "description": "A free online community where people learn AI and emerging technology by doing and team up to finish real projects.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Salt Lake City",
+          "addressRegion": "UT",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://goingendo.com/#website",
+        "url": "https://goingendo.com/",
+        "name": "Going Endo",
+        "description": "Going Endo is a free community to learn AI and emerging tech by doing. Team up on real problems and finish a working project in 30 days. Join free.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://goingendo.com/#organization"
+        }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://goingendo.com/#webpage",
+        "url": "https://goingendo.com/",
+        "name": "Going Endo: Learn AI by Doing, Together",
+        "description": "Going Endo is a free community to learn AI and emerging tech by doing. Team up on real problems and finish a working project in 30 days. Join free.",
+        "isPartOf": {
+          "@id": "https://goingendo.com/#website"
+        },
+        "about": {
+          "@id": "https://goingendo.com/#organization"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://goingendo.com/assets/og.png"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://goingendo.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Going Endo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Going Endo is a free online community where people learn AI and emerging technology by doing. Members pick a real problem, team up with people who have different skills, and work together for 30 days to finish a working project."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Going Endo free to join?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Joining takes one email and costs nothing. You can look at public challenges and community discussions before you decide to take part."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to know how to code?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Teams mix people with different skills, including coders, designers, researchers and experts in a field. People with real problems and deep know-how are as welcome as people who build."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Going Endo work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You join free, learn what AI can do today in live sessions, pick a real problem and team up, then work together for 30 days to finish a working project you can show."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is Going Endo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Going Endo is online, so you can take part from anywhere. Going Endo LLC is based in Salt Lake City, Utah."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -47,7 +144,7 @@
   <header class="site-header">
     <nav class="wrap nav" aria-label="Main">
       <a href="#top" class="brand">
-        <img src="assets/logo.jpg" alt="" width="44" height="44">
+        <img src="assets/logo.jpg" alt="Going Endo logo" width="44" height="44">
         <span>GOING ENDO</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
@@ -139,6 +236,18 @@
       </div>
     </section>
 
+    <!-- FAQ -->
+    <section id="faq" class="wrap section">
+      <h2 class="display teal">Questions and answers.</h2>
+      <div class="faq">
+          <details><summary>What is Going Endo?</summary><p>Going Endo is a free online community where people learn AI and emerging technology by doing. Members pick a real problem, team up with people who have different skills, and work together for 30 days to finish a working project.</p></details>
+          <details><summary>Is Going Endo free to join?</summary><p>Yes. Joining takes one email and costs nothing. You can look at public challenges and community discussions before you decide to take part.</p></details>
+          <details><summary>Do I need to know how to code?</summary><p>No. Teams mix people with different skills, including coders, designers, researchers and experts in a field. People with real problems and deep know-how are as welcome as people who build.</p></details>
+          <details><summary>How does Going Endo work?</summary><p>You join free, learn what AI can do today in live sessions, pick a real problem and team up, then work together for 30 days to finish a working project you can show.</p></details>
+          <details><summary>Where is Going Endo?</summary><p>Going Endo is online, so you can take part from anywhere. Going Endo LLC is based in Salt Lake City, Utah.</p></details>
+      </div>
+    </section>
+
     <!-- FINAL CTA -->
     <section class="band-teal">
       <div class="wrap section final">
@@ -150,7 +259,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer">
-      <p><a href="#journey">How it works</a> &middot; <a href="#challenge">Challenge #1</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
+      <p><a href="#journey">How it works</a> &middot; <a href="#challenge">Challenge #1</a> &middot; <a href="#faq">FAQ</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
       <p>&copy; <span id="year">2026</span> Going Endo LLC</p>
     </div>
   </footer>
