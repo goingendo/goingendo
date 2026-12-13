@@ -1,20 +1,16 @@
-.flow { max-width: 640px; min-height: 70vh; padding-top: 40px; padding-bottom: 80px; }
-.progress { color: var(--muted); font-weight: 600; margin-bottom: 12px; }
-fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
-legend { font: 700 clamp(1.6rem, 4vw, 2.25rem) / 1.2 var(--display); color: var(--teal); margin-bottom: 24px; padding: 0; }
-legend:focus { outline: none; }
-.pick { display: flex; gap: 14px; align-items: flex-start; background: var(--white); border: 1.5px solid var(--field-line); border-radius: var(--radius); padding: 20px; margin-bottom: 12px; cursor: pointer; }
-.pick input { margin-top: 5px; accent-color: var(--teal); }
-.pick b { display: block; font-size: 1.125rem; }
-.pick:has(input:checked) { border-color: var(--teal); box-shadow: inset 0 0 0 2px var(--teal); }
-.pick:has(input:focus-visible) { outline: 3px solid var(--teal); outline-offset: 2px; }
+.flow { max-width: 560px; min-height: 70vh; padding-top: 40px; padding-bottom: 80px; }
+.flow h1 { margin-bottom: 24px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border: 0; margin: 0 0 24px; padding: 0; min-width: 0; }
+.toggle label { cursor: pointer; }
+.toggle input { position: absolute; opacity: 0; }
+.toggle span { display: grid; place-items: center; min-height: 52px; padding: 8px 12px; text-align: center; font-weight: 600; border: 1.5px solid var(--field-line); border-radius: 999px; background: var(--white); }
+.toggle input:checked + span { background: var(--teal); border-color: var(--teal); color: var(--ivory); }
+.toggle input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
+.flow .btn[type="submit"] { width: 100%; }
 .field { margin-bottom: 20px; }
 .field label { display: block; font-weight: 600; margin-bottom: 6px; }
 .field input, .field textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: inherit; color: var(--ink); background: var(--white); border: 1.5px solid var(--field-line); border-radius: var(--radius-sm); }
 [aria-invalid="true"] { border-color: var(--error) !important; border-width: 2px !important; }
 .msg, .form-error { color: var(--error); margin-top: 8px; font-size: .9375rem; }
-.flow-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 28px; }
-.flow-actions #back { margin-right: auto; }
 .hp { position: absolute; left: -9999px; }
-.next-steps { margin: 24px 0; padding-left: 20px; }
-.next-steps li { margin-bottom: 8px; }
