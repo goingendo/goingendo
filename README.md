@@ -1,12 +1,9 @@
 # goingendo
 
-Going Endo LLC landing page: AI Briefings, Workshops and Sprints.
+Going Endo LLC site. Plain HTML, CSS and JavaScript, no build step. Deploys on Vercel from `main`.
 
-Plain HTML, CSS and JavaScript, no build step. Deploys on Vercel from `main`.
-
-- `index.html`: landing page with the `#book-briefing` intake form
+- `index.html`: landing page
+- `start.html` + `js/start.js`: three-step Get started flow. Saves to Supabase `start_requests` (insert only) and emails through Formspree form `xjyykvle`
 - `privacy.html`: privacy policy
-- `css/`: `tokens` (palette and type), `base`, `layout`, `sections`, `form`
-- `js/nav.js`: mobile menu
-- `js/form.js`: validation and submit. Requests are saved to Supabase (`briefing_requests`, insert only) and emailed through Formspree form `xjyykvle`
+- `css/`: `tokens`, `base`, `layout`, `landing`, `start`
 - Analytics: Google tag `G-PE0M7C7KN4`

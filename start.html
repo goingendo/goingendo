@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PE0M7C7KN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PE0M7C7KN4');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get started | Going Endo</title>
+  <meta name="description" content="Start a paid discovery or a partnership with Going Endo in three short steps.">
+  <link rel="canonical" href="https://goingendo.com/start.html">
+  <meta name="theme-color" content="#123C3A">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/start.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a href="/" class="brand"><img src="assets/mark-sm.png" alt="" width="24" height="41"><span>Going Endo</span></a>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#what">What we do</a>
+        <a href="index.html#how">How a pilot works</a>
+        <a href="index.html#start">Ways to start</a>
+      </div>
+      <a href="start.html" class="btn btn-lime">Get started</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap flow">
+    <noscript><p>This form needs JavaScript. Please turn it on and reload.</p></noscript>
+    <form id="start-form" novalidate>
+      <p class="progress" aria-live="polite">Step <span id="step-number">1</span> of 3</p>
+      <p class="hp" aria-hidden="true"><label>Leave this empty <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
+
+      <fieldset class="step">
+        <legend tabindex="-1">How do you want to start?</legend>
+        <label class="pick"><input type="radio" name="path" value="Paid discovery" checked><span><b>Solve a problem</b>Start a paid discovery for your business.</span></label>
+        <label class="pick"><input type="radio" name="path" value="Partnership"><span><b>Partner with us</b>Networks, engineering partners and co-founders.</span></label>
+      </fieldset>
+
+      <fieldset class="step" hidden>
+        <legend tabindex="-1" data-discovery="What needs fixing?" data-partner="What do you want to do together?">What needs fixing?</legend>
+        <div class="field"><label for="s-topic" data-discovery="Which workflow or task?" data-partner="What kind of partnership?">Which workflow or task?</label><input id="s-topic" name="topic" required maxlength="200" aria-describedby="s-topic-error"><p class="msg" id="s-topic-error" hidden></p></div>
+        <div class="field"><label for="s-details" data-discovery="What does it cost you today, and what have you tried?" data-partner="Tell us a little more">What does it cost you today, and what have you tried?</label><textarea id="s-details" name="details" rows="5" required maxlength="2000" aria-describedby="s-details-error"></textarea><p class="msg" id="s-details-error" hidden></p></div>
+        <p class="hint">Please leave out confidential details.</p>
+      </fieldset>
+
+      <fieldset class="step" hidden>
+        <legend tabindex="-1">Where do we reply?</legend>
+        <div class="field"><label for="s-name">Name</label><input id="s-name" name="name" type="text" autocomplete="name" placeholder="" required maxlength="200" aria-describedby="s-name-error"><p class="msg" id="s-name-error" hidden></p></div>
+        <div class="field"><label for="s-email">Work email</label><input id="s-email" name="email" type="email" autocomplete="email" placeholder="" required maxlength="200" aria-describedby="s-email-error"><p class="msg" id="s-email-error" hidden></p></div>
+        <div class="field"><label for="s-company">Company or organization</label><input id="s-company" name="company" type="text" autocomplete="organization" placeholder="" required maxlength="200" aria-describedby="s-company-error"><p class="msg" id="s-company-error" hidden></p></div>
+        <p class="hint">We use these details only to reply to you. <a href="privacy.html">Privacy Policy</a></p>
+      </fieldset>
+
+      <p class="form-error" role="alert" hidden>Your request didn't send. Check your connection and try again. Your answers are still here.</p>
+      <div class="flow-actions">
+        <button type="button" class="btn btn-outline" id="back" hidden>Back</button>
+        <button type="submit" class="btn btn-lime" id="next">Continue</button>
+      </div>
+    </form>
+
+    <div id="done" tabindex="-1" hidden>
+      <h1>You've started.</h1>
+      <p id="done-text"></p>
+      <ol class="next-steps">
+        <li>We read what you sent.</li>
+        <li>We reply to your work email to arrange a conversation.</li>
+        <li>We agree scope and price before anything is billed.</li>
+      </ol>
+      <div class="actions">
+        <button type="button" class="btn btn-lime" id="download">Download your summary</button>
+        <a href="/" class="btn btn-outline">Back to home</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer">
+      <p>&copy; <span id="year">2026</span> Going Endo LLC, Utah</p>
+      <p><a href="privacy.html">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script src="js/nav.js"></script>
+  <script src="js/start.js"></script>
+</body>
+</html>

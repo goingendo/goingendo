@@ -1,15 +1,17 @@
 # Going Endo
 
-> AI Briefings, Workshops and Sprints that redesign real workflows and verify the results with people. Going Endo LLC, Salt Lake County, Utah.
+> Bring us a costly workflow. We define the problem, build an AI solution and prove it in a pilot. Going Endo LLC, Utah.
 
-## Offerings
+## What we do
 
-- AI Briefings: focused executive and partner sessions.
-- AI Workshops: problem discovery and workflow mapping with an AI and Creating Shared Value roadmap.
-- AI Sprints: multi-week build, evaluation and human-verified implementation.
+- Paid problem discovery
+- AI solution development and integration
+- Pilot and deployment
+- Ongoing support
+- Venture development
 
 ## Pages
 
 - [Home](https://goingendo.com/)
-- [Book an AI Briefing](https://goingendo.com/#book-briefing)
+- [Get started](https://goingendo.com/start.html)
 - [Privacy Policy](https://goingendo.com/privacy.html)
