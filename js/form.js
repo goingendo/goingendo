@@ -1,4 +1,7 @@
-// Briefing intake. To move to another backend, change FORM_ENDPOINT and send().
+// Briefing intake. Each request is saved to Supabase and emailed through Formspree.
+// The publishable key is meant to be public: row level security allows inserts only.
+const SUPABASE_URL = 'https://shllfixeaajoreetfibm.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_gXNP3IlUVe6UecweyeWX3w_YhOu2vIz';
 const FORM_ENDPOINT = 'https://formspree.io/f/xjyykvle';
 
 const form = document.getElementById('briefing-form');
@@ -36,9 +39,23 @@ document.querySelectorAll('[data-offer]').forEach((link) =>
   })
 );
 
-async function send(data) {
-  const res = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { Accept: 'application/json' }, body: data });
+async function post(url, options) {
+  const res = await fetch(url, { method: 'POST', ...options });
   if (!res.ok) throw new Error('Request failed: ' + res.status);
+}
+
+// Succeeds if at least one of the two receives the request
+async function send(data) {
+  if (data.get('_gotcha')) return; // spam trap
+  const row = {};
+  ['name', 'email', 'organization', 'goal', 'next_step'].forEach((key) => { row[key] = data.get(key).trim(); });
+  await Promise.any([
+    post(SUPABASE_URL + '/rest/v1/briefing_requests', {
+      headers: { apikey: SUPABASE_KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+      body: JSON.stringify(row),
+    }),
+    post(FORM_ENDPOINT, { headers: { Accept: 'application/json' }, body: data }),
+  ]);
 }
 
 form.noValidate = true;
