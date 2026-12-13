@@ -2,12 +2,18 @@
 .photo { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; background: var(--sage); }
 .hero { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding-top: clamp(32px, 6vw, 80px); padding-bottom: var(--section); }
 .band-white { background: var(--white); }
-.steps { list-style: none; margin: 40px 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-.steps h3 { margin: 18px 0 8px; }
-.steps p { color: var(--muted); }
-.center { text-align: center; }
-.chips { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
-.chips li { background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 10px 20px; font-weight: 600; }
+.trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 40px; }
+.trio div { border-top: 3px solid var(--teal); padding-top: 20px; }
+.trio p { margin-top: 8px; color: var(--muted); }
+.case { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-top: 64px; }
+.case:nth-of-type(even) .photo { order: 2; }
+.case h3 { font-size: 1.6rem; }
+.case ul { margin: 14px 0 24px; padding-left: 20px; color: var(--muted); }
+.tag { font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+.choices2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
+.choices2 article { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; background: var(--ivory); border: 1px solid var(--line); border-radius: 28px; padding: clamp(24px, 4vw, 40px); }
+.choices2 ul { margin: 0 0 16px; padding-left: 20px; }
+.choices2 .btn { margin-top: auto; }
 .on-teal { background: var(--teal); color: var(--on-dark); }
 .on-teal h2 { color: var(--ivory); }
 .chat { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
@@ -18,7 +24,9 @@
 .demo p { margin: 16px 0 28px; max-width: 30rem; font-size: 1.125rem; }
 .qr { width: 220px; height: 220px; border-radius: var(--radius); }
 @media (max-width: 860px) {
-  .hero, .steps { grid-template-columns: 1fr; }
+  .hero, .trio, .case, .choices2 { grid-template-columns: 1fr; }
+  .case { gap: 18px; margin-top: 44px; }
+  .case:nth-of-type(even) .photo { order: 0; }
   .demo { flex-direction: column; align-items: flex-start; }
   .hero .actions .btn { width: 100%; }
 }
