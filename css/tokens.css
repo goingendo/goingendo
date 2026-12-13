@@ -1,0 +1,20 @@
+/* Going Endo design tokens: Grounded Futurism */
+:root {
+  --teal: #123C3A;
+  --teal-deep: #0B2726;
+  --lime: #C7F36B;
+  --lime-hover: #B9E85A;
+  --ivory: #F5F3EA;
+  --white: #FFFFFF;
+  --ink: #1C2625;
+  --muted: #4A5654;
+  --on-dark: #D6E0DA;
+  --line: #DAD7CB;
+  --field-line: #77817E;
+  --error: #8A1F1F;
+  --radius-sm: 8px;
+  --radius: 14px;
+  --display: "Sora", "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, sans-serif;
+  --section: clamp(64px, 9vw, 128px);
+}

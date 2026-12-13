@@ -1,34 +1,15 @@
 # Going Endo
 
-> A free community to learn AI by making something real with other people. Join free, team up on a real problem, and finish a project you can show in 30 days.
+> AI Briefings, Workshops and Sprints that redesign real workflows and verify the results with people. Going Endo LLC, Salt Lake County, Utah.
 
-Going Endo LLC is in Salt Lake City, Utah. The community is online.
+## Offerings
 
-## How it works
-
-1. Join. One email. It is free.
-2. Learn. See what AI can do today.
-3. Team up. Pick a real problem and find your people.
-4. Make it. 30 days. One project you can show.
+- AI Briefings: focused executive and partner sessions.
+- AI Workshops: problem discovery and workflow mapping with an AI and Creating Shared Value roadmap.
+- AI Sprints: multi-week build, evaluation and human-verified implementation.
 
 ## Pages
 
 - [Home](https://goingendo.com/)
+- [Book an AI Briefing](https://goingendo.com/#book-briefing)
 - [Privacy Policy](https://goingendo.com/privacy.html)
-
-## Questions
-
-**What is Going Endo?**
-A free community to learn AI by making something real with other people.
-
-**Is it free to join?**
-Yes. Joining takes one email.
-
-**Do I need to know how to code?**
-No. Teams mix coders, designers, researchers and experts in a field.
-
-**How does it work?**
-Join, learn, team up, then make a project in 30 days.
-
-**Where is Going Endo?**
-Online, so you can join from anywhere. Going Endo LLC is in Salt Lake City, Utah.
