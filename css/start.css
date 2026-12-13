@@ -1,16 +1,19 @@
-.flow { max-width: 560px; min-height: 70vh; padding-top: 40px; padding-bottom: 80px; }
-.flow h1 { margin-bottom: 24px; }
+.flow { max-width: 600px; padding-top: 24px; padding-bottom: 32px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; border: 0; margin: 0 0 24px; padding: 0; min-width: 0; }
-.toggle label { cursor: pointer; }
-.toggle input { position: absolute; opacity: 0; }
-.toggle span { display: grid; place-items: center; min-height: 52px; padding: 8px 12px; text-align: center; font-weight: 600; border: 1.5px solid var(--field-line); border-radius: 999px; background: var(--white); }
-.toggle input:checked + span { background: var(--teal); border-color: var(--teal); color: var(--ivory); }
-.toggle input:focus-visible + span { outline: 3px solid var(--teal); outline-offset: 2px; }
-.flow .btn[type="submit"] { width: 100%; }
-.field { margin-bottom: 20px; }
-.field label { display: block; font-weight: 600; margin-bottom: 6px; }
-.field input, .field textarea { width: 100%; min-height: 50px; padding: 12px 14px; font: inherit; color: var(--ink); background: var(--white); border: 1.5px solid var(--field-line); border-radius: var(--radius-sm); }
-[aria-invalid="true"] { border-color: var(--error) !important; border-width: 2px !important; }
-.msg, .form-error { color: var(--error); margin-top: 8px; font-size: .9375rem; }
-.hp { position: absolute; left: -9999px; }
+.chatbox { display: flex; flex-direction: column; background: var(--sage); border-radius: 28px; padding: 14px; }
+.chat-head { display: flex; align-items: center; gap: 10px; background: var(--white); border-radius: var(--radius); padding: 8px 14px; font-weight: 600; }
+.chat-head button { margin-left: auto; min-height: 36px; background: none; border: 0; color: var(--teal); font: inherit; font-size: .875rem; text-decoration: underline; cursor: pointer; }
+.chat { list-style: none; margin: 0; padding: 16px 0; display: flex; flex-direction: column; gap: 10px; height: min(52vh, 440px); min-height: 260px; overflow-y: auto; }
+.chat li { max-width: 85%; padding: 10px 14px; border-radius: 16px; line-height: 1.45; white-space: pre-wrap; overflow-wrap: anywhere; }
+.chat li:first-child { margin-top: auto; }
+.chat .us { align-self: flex-start; background: var(--white); border-bottom-left-radius: 4px; }
+.chat .them { align-self: flex-end; background: var(--teal); color: var(--ivory); border-bottom-right-radius: 4px; }
+.chat .brief { max-width: 100%; width: 100%; }
+.replies { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.replies button { min-height: 44px; padding: 8px 16px; font: inherit; font-weight: 600; color: var(--teal); background: var(--white); border: 1.5px solid var(--teal); border-radius: 999px; cursor: pointer; }
+.replies button:hover { background: var(--teal); color: var(--ivory); }
+#composer { display: flex; gap: 8px; }
+#composer input { flex: 1; min-width: 0; min-height: 52px; padding: 0 18px; font: inherit; color: var(--ink); background: var(--white); border: 1.5px solid var(--field-line); border-radius: 999px; }
+#composer input[aria-invalid="true"] { border: 2px solid var(--error); }
+.msg { color: var(--error); background: var(--white); border-radius: var(--radius-sm); padding: 8px 12px; margin-top: 8px; font-size: .9375rem; }
+.legal { margin-top: 12px; text-align: center; font-size: .875rem; }
