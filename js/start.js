@@ -11,21 +11,10 @@ const input = document.getElementById('answer');
 const error = document.getElementById('answer-error');
 
 const FLOWS = {
-  'Paid discovery': [
-    { label: 'Problem', ask: "Let's start your discovery. What's slowing your business down?" },
-    { label: 'How often', ask: 'How often does it happen?', options: ['Daily', 'Weekly', 'Monthly'] },
-    { label: 'Done today with', ask: 'How do you handle it today?', options: ['By hand', 'Spreadsheets', 'Email', 'Business software'] },
-    { label: 'A win looks like', ask: 'What would make this a win?', options: ['Save time', 'Fewer errors', 'Lower cost', 'More sales'] },
-  ],
-  'Partnership': [
-    { label: 'Idea', ask: 'Good to meet you. What would you like to do together?' },
-    { label: 'Partner type', ask: 'Which describes you?', options: ['Industry network', 'Engineering partner', 'Researcher', 'Co-founder'] },
-  ],
+  'Paid discovery': [{ label: 'Problem', ask: "Hi! What's slowing your business down?" }],
+  'Partnership': [{ label: 'Idea', ask: 'Hi! What would you like to do together?' }],
 };
-const COMMON = [
-  { label: 'Company', ask: "What's your company or organization called?" },
-  { label: 'Email', ask: 'What work email should we use to continue?', type: 'email' },
-];
+const COMMON = [{ label: 'Email', ask: "What's your email? We'll reply there.", type: 'email' }];
 
 const path = new URLSearchParams(location.search).get('path') === 'partner' ? 'Partnership' : 'Paid discovery';
 const steps = [...FLOWS[path], ...COMMON];
@@ -44,16 +33,9 @@ function say(who, text, extra) {
 function ask() {
   const step = steps[answers.length];
   say('us', step.ask);
-  replies.replaceChildren(...(step.options || []).map((option) => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.textContent = option;
-    b.addEventListener('click', () => answer(option));
-    return b;
-  }));
   input.type = step.type || 'text';
-  input.autocomplete = step.type === 'email' ? 'email' : step.label === 'Company' ? 'organization' : 'off';
-  input.placeholder = step.options ? 'Tap one or type your own' : 'Type your answer';
+  input.autocomplete = step.type === 'email' ? 'email' : 'off';
+  input.placeholder = step.type === 'email' ? 'name@company.com' : 'Type your answer';
   document.getElementById('answer-label').textContent = step.ask;
 }
 
@@ -79,8 +61,7 @@ async function post(url, options) {
   if (!res.ok) throw new Error('Request failed: ' + res.status);
 }
 
-const brief = () => [path === 'Partnership' ? 'Partnership brief' : 'Discovery brief', '',
-  ...steps.map((s, i) => s.label + ': ' + answers[i])].join('\n');
+const details = () => steps.map((s, i) => s.label + ': ' + answers[i]).join('\n');
 
 function choice(label, action) {
   const b = document.createElement('button');
@@ -93,11 +74,10 @@ function choice(label, action) {
 async function finish() {
   composer.hidden = true;
   replies.replaceChildren();
-  const waiting = say('us', 'Saving your brief…');
+  const waiting = say('us', 'Sending…');
   const row = {
     path,
-    details: brief().slice(0, 2000),
-    company: answers[steps.length - 2].slice(0, 200),
+    details: details().slice(0, 2000),
     email: answers[steps.length - 1].slice(0, 200),
   };
   const data = new FormData();
@@ -118,16 +98,7 @@ async function finish() {
   }
   finished = true;
   if (typeof gtag === 'function') gtag('event', 'generate_lead', { form_name: 'start_chat', path });
-  waiting.textContent = "You're started. Here is your brief:";
-  say('us', brief(), 'brief');
-  say('us', "We'll email " + row.email + ' to take the next step.');
-  replies.replaceChildren(choice('Download my brief', () => {
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([brief()], { type: 'text/plain' }));
-    a.download = 'going-endo-brief.txt';
-    a.click();
-    URL.revokeObjectURL(a.href);
-  }));
+  waiting.textContent = "You're started. We'll email " + row.email + '.';
 }
 
 function begin() {
