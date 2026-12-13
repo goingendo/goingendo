@@ -8,6 +8,7 @@
 .case { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-top: 64px; }
 .case:nth-of-type(even) .photo { order: 2; }
 .case h3 { font-size: 1.6rem; }
+.case h3 + p { margin-top: 8px; }
 .case ul { margin: 14px 0 24px; padding-left: 20px; color: var(--muted); }
 .tag { font-weight: 600; color: var(--muted); margin-bottom: 4px; }
 .choices2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 40px; }
