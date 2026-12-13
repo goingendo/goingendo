@@ -36,9 +36,9 @@
     <nav class="wrap nav" aria-label="Main">
       <a href="/" class="brand"><img src="assets/mark-sm.png" alt="" width="24" height="41"><span>Going Endo</span></a>
       <div class="nav-links" id="nav-links">
-        <a href="#what">What we do</a>
-        <a href="#how">How a pilot works</a>
-        <a href="#start">Ways to start</a>
+        <details class="drop"><summary>What we do</summary><div><a href="#discover">Discover</a><a href="#develop">Develop</a><a href="#deploy">Deploy</a><a href="#venture">Venture</a></div></details>
+        <details class="drop"><summary>Research</summary><div><a href="#work">Our approach</a><a href="#horizon">Technology horizon</a><a href="#support">Human oversight</a></div></details>
+        <details class="drop"><summary>Partners</summary><div><a href="start.html?path=partner">Partner with us</a><a href="#start">Ways to start</a></div></details>
       </div>
       <a href="start.html" class="btn btn-lime">Get started</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
@@ -50,77 +50,101 @@
   <main id="main">
     <section class="wrap hero">
       <div>
-        <h1>Turn a costly problem into a working solution.</h1>
-        <p class="lede">Going Endo finds the problem with you, builds the AI to solve it and proves it in a pilot.</p>
+        <h1>Research turned into working solutions.</h1>
+        <p class="lede">Going Endo is an applied AI research and commercialization studio. Bring us a problem and we discover, develop and prove a solution with you.</p>
         <div class="actions">
           <a href="start.html?path=discovery" class="btn btn-lime">Start paid discovery</a>
           <a href="start.html?path=partner" class="btn btn-outline">Partner with us</a>
         </div>
-        <p class="hint">Two quick questions. Nothing to pay today.</p>
       </div>
-      <div class="hero-art"><img src="assets/mark.png" alt="" width="300" height="557"></div>
+      <div class="phone" aria-hidden="true">
+        <p class="phone-bar"><img src="assets/mark-sm.png" alt="" width="14" height="24">Going Endo<span>Example</span></p>
+        <ul class="chat"><li class="us">What is slowing your business down?</li><li class="them">Scheduling takes all Monday.</li><li class="us">Who does it, and with which tools?</li><li class="them">Two people and a spreadsheet.</li><li class="us">Good place to start.</li></ul>
+      </div>
     </section>
 
-    <section id="what" class="band-white">
+    <section id="work" class="band-white">
       <div class="wrap section">
-        <h2>Put AI to work on a real problem</h2>
+        <h2>Put AI research to work for your business</h2>
         <div class="trio">
-          <div><h3>Find it</h3><p>Pick the workflow that costs you the most time or money.</p></div>
-          <div><h3>Build it</h3><p>Get a solution that fits your tools and your team.</p></div>
-          <div><h3>Prove it</h3><p>See the results in a pilot before you commit to more.</p></div>
+          <div><h3>Research and experiment</h3><p>We test emerging AI against hard problems before recommending it.</p></div>
+          <div><h3>Develop and deploy</h3><p>Promising results become tools your team can use, with safety built in.</p></div>
+          <div><h3>Commercialize</h3><p>What works more than once can become a product or a venture.</p></div>
         </div>
       </div>
     </section>
 
-    <section id="how" class="on-teal">
-      <div class="wrap section">
-        <h2>How you get to a pilot</h2>
-        <ol class="path">
-          <li><h3>Tell us the problem</h3><p>Use the short form.</p></li>
-          <li><h3>Agree the scope</h3><p>We talk, then you see the price before anything is billed.</p></li>
-          <li><h3>Paid discovery</h3><p>A two-week, fixed-fee look at the problem, baseline and value.</p></li>
-          <li><h3>Pilot</h3><p>We build, test and measure with you.</p></li>
-        </ol>
-        <a href="start.html" class="btn btn-lime">Tell us your problem</a>
+    <section class="on-teal">
+      <div class="wrap section demo">
+        <div>
+          <h2>See how a discovery starts</h2>
+          <p>Scan the code with your phone, or tap the button. Tell us one problem in a sentence.</p>
+          <a href="start.html" class="btn btn-lime">Try it now</a>
+        </div>
+        <img class="qr" src="assets/qr-start.svg" alt="QR code that opens goingendo.com/start.html" width="220" height="220">
       </div>
     </section>
 
     <section class="wrap section">
-      <h2>What we do</h2>
-      <article class="feature">
-        <div class="feature-copy"><h3>Find the problem worth solving</h3><p>We map the workflow, who pays for it, what it costs today and what fixing it could be worth.</p></div>
-        <div class="panel" aria-hidden="true"><p class="panel-title">Discovery notes<span>Example</span></p><ul class="rows"><li><span>Workflow</span><b>Quote requests</b></li><li><span>Today</span><b>Typed in by hand</b></li><li><span>Owner</span><b>Operations lead</b></li><li><span>Measure</span><b>Hours per week</b></li></ul></div>
-      </article>
-      <article class="feature">
-        <div class="feature-copy"><h3>Build around the way you work</h3><p>We build a focused AI app, agent or automation and connect it to the software and data you approve.</p></div>
-        <div class="panel" aria-hidden="true"><p class="panel-title">How it connects<span>Example</span></p><ol class="nodes"><li>Your email and files</li><li>AI drafts the entry</li><li>A person approves</li><li>Your system updates</li></ol></div>
-      </article>
-      <article class="feature">
-        <div class="feature-copy"><h3>Prove it before you scale it</h3><p>We test in your real operation and measure against where you started. You decide what happens next.</p></div>
-        <div class="panel" aria-hidden="true"><p class="panel-title">Pilot scorecard<span>Example</span></p><ul class="rows"><li><span>Time per task</span><b>Before and after</b></li><li><span>Errors</span><b>Before and after</b></li><li><span>Team sign-off</span><b>Yes or no</b></li><li><span>Next step</span><b>Expand, adjust or stop</b></li></ul></div>
-      </article>
-      <article class="feature">
-        <div class="feature-copy"><h3>Keep it working</h3><p>Where you need it, we maintain, monitor and improve what we deploy.</p></div>
-        <div class="panel" aria-hidden="true"><p class="panel-title">Support<span>Example</span></p><ul class="rows"><li><span>Monitoring</span><b>What broke, what drifted</b></li><li><span>Updates</span><b>Models and integrations</b></li><li><span>Control</span><b>People approve key actions</b></li></ul></div>
-      </article>
-      <article class="feature">
-        <div class="feature-copy"><h3>Turn a repeat solution into a venture</h3><p>When the same problem shows up again, a solution can become a software product or a joint venture.</p></div>
-        <div class="panel" aria-hidden="true"><p class="panel-title">From one customer to many<span>Example</span></p><ol class="nodes"><li>One working pilot</li><li>Reusable parts</li><li>Software product or venture</li></ol></div>
-      </article>
+      <h2>From first problem to new venture</h2>
+      <div class="cases">
+        <article class="case" id="discover">
+          <div class="art" aria-hidden="true"><ul class="chat"><li class="them">Quotes take us two days.</li><li class="us">Where does the time go?</li><li class="them">Retyping from email.</li><li class="us">Let us measure that first.</li></ul></div>
+          <p class="tag">Discover</p>
+          <h3>Find the problem worth solving</h3>
+          <p>We map the workflow, who pays for it and what it costs today.</p>
+          <details><summary>See an example</summary><p>A distributor retypes quote requests by hand. Discovery times each step and picks the one worth fixing. This is an illustration, not a customer story.</p></details>
+        </article>
+        <article class="case" id="develop">
+          <div class="art" aria-hidden="true"><ol class="nodes"><li>Email arrives</li><li>AI drafts the quote</li><li>A person approves</li><li>Your system updates</li></ol></div>
+          <p class="tag">Develop</p>
+          <h3>Build around the way you work</h3>
+          <p>We build an AI app, agent or automation that connects to tools you approve.</p>
+          <details><summary>See an example</summary><p>An agent drafts each quote from the email and your price list. Nothing is sent until a person approves it. This is an illustration, not a customer story.</p></details>
+        </article>
+        <article class="case" id="deploy">
+          <div class="art" aria-hidden="true"><ul class="rows"><li><span>Time per quote</span><b>Before and after</b></li><li><span>Errors</span><b>Before and after</b></li><li><span>Team sign-off</span><b>Yes or no</b></li></ul></div>
+          <p class="tag">Deploy</p>
+          <h3>Prove it in real work</h3>
+          <p>A pilot runs in your operation and is measured against where you started.</p>
+          <details><summary>See an example</summary><p>The team uses the tool on live requests for a few weeks, then decides to expand, adjust or stop. This is an illustration, not a customer story.</p></details>
+        </article>
+        <article class="case" id="support">
+          <div class="art" aria-hidden="true"><ul class="rows"><li><span>Monitoring</span><b>What broke, what drifted</b></li><li><span>Audit trail</span><b>Who approved what</b></li><li><span>Costs</span><b>A set limit on AI use</b></li></ul></div>
+          <p class="tag">Support</p>
+          <h3>Keep people in control</h3>
+          <p>We monitor and improve what we deploy, with human approval for important actions.</p>
+          <details><summary>See an example</summary><p>When a supplier changes a price list format, monitoring flags it and a person checks before quotes go out. This is an illustration, not a customer story.</p></details>
+        </article>
+        <article class="case" id="venture">
+          <div class="art" aria-hidden="true"><ol class="nodes"><li>One working pilot</li><li>Reusable parts</li><li>Product or venture</li></ol></div>
+          <p class="tag">Venture</p>
+          <h3>Turn repeat solutions into products</h3>
+          <p>When the same problem appears again, we can build a software product or joint venture.</p>
+          <details><summary>See an example</summary><p>A quoting tool that works for one distributor is adapted for others, with terms agreed with the partner. This is an illustration, not a customer story.</p></details>
+        </article>
+        <article class="case" id="horizon">
+          <div class="art" aria-hidden="true"><ul class="rows"><li><span>Now</span><b>AI and IoT</b></li><li><span>Evaluating</span><b>Blockchain, AR and VR, robotics</b></li><li><span>Longer term</span><b>Quantum and neuromorphic</b></li></ul></div>
+          <p class="tag">Research</p>
+          <h3>Explore what comes next</h3>
+          <p>AI and connected systems come first. Other technologies are tested when a real problem calls for them.</p>
+          <details><summary>See an example</summary><p>A logistics problem might lead us to test computer vision, only if it beats a simpler fix. This is an illustration, not a customer story.</p></details>
+        </article>
+      </div>
     </section>
 
     <section id="start" class="band-white">
       <div class="wrap section">
-        <h2>How do you want to start?</h2>
+        <h2>How do you want to get started?</h2>
         <div class="choices2">
           <article>
-            <h3>I have a problem to solve</h3>
-            <p>For owners, executives and operations leaders with a slow or costly workflow.</p>
+            <h3>Start directly</h3>
+            <p>For owners and operations leaders with a slow or costly workflow. Send us the problem. Nothing to pay today.</p>
             <a href="start.html?path=discovery" class="btn btn-lime">Start paid discovery</a>
           </article>
           <article>
-            <h3>I want to build with you</h3>
-            <p>For industry networks, engineering partners and venture co-founders.</p>
+            <h3>Work with us as a partner</h3>
+            <p>For industry networks, engineering partners, researchers and venture co-founders.</p>
             <a href="start.html?path=partner" class="btn btn-outline">Partner with us</a>
           </article>
         </div>
@@ -129,10 +153,13 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer">
-      <p>&copy; <span id="year">2026</span> Going Endo LLC, Utah</p>
-      <p><a href="privacy.html">Privacy Policy</a></p>
+    <div class="wrap footer-cols">
+      <div><h2>What we do</h2><a href="#discover">Discover</a><a href="#develop">Develop</a><a href="#deploy">Deploy</a><a href="#venture">Venture</a></div>
+      <div><h2>Research</h2><a href="#work">Our approach</a><a href="#horizon">Technology horizon</a></div>
+      <div><h2>Get started</h2><a href="start.html">Start paid discovery</a><a href="start.html?path=partner">Partner with us</a></div>
+      <div><h2>Company</h2><a href="privacy.html">Privacy Policy</a></div>
     </div>
+    <p class="wrap">&copy; <span id="year">2026</span> Going Endo LLC, Utah</p>
   </footer>
 
   <script src="js/nav.js"></script>

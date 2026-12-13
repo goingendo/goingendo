@@ -18,3 +18,12 @@ if (toggle && links) {
 
 const year = document.getElementById('year');
 if (year) year.textContent = new Date().getFullYear();
+
+// Header dropdowns: one open at a time, close on outside click or Escape
+const drops = [...document.querySelectorAll('.drop')];
+document.addEventListener('click', (e) => {
+  drops.forEach((d) => { if (!d.contains(e.target) || e.target.closest('a')) d.open = false; });
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') drops.forEach((d) => { d.open = false; });
+});
